@@ -1,8 +1,5 @@
 {
-  "date": "2026-11-29",
-  "skip": false,
-  "commit_hours": [
-    9,
-    14
-  ]
+  "date": "2026-11-30",
+  "skip": true,
+  "commit_hours": []
 }
