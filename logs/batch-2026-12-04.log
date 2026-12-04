@@ -3,3 +3,4 @@
 2026-12-04T21:30:20+00:00  seq=003/015  recompute daily rollup
 2026-12-04T21:30:20+00:00  seq=004/015  recompute daily rollup
 2026-12-04T21:30:20+00:00  seq=005/015  prune stale entries
+2026-12-04T21:30:20+00:00  seq=006/015  update snapshot
